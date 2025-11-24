@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: #111;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: #000;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #e50914;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 15px;
+}
+
+/* BANNER COM VÍDEO */
+
+.banner-video {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+  background: black;
+}
+
+.banner-video video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.4), #111);
+}
+
+.banner-text {
+  position: absolute;
+  bottom: 40px;
+  left: 20px;
+  z-index: 2;
+}
+
+.banner-text h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.banner-text p {
+  color: #ccc;
+  margin-top: 6px;
+}
+
+/* CONTEÚDO */
+
+.content {
+  padding: 18px;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: #ccc;
+  font-size: 12px;
+}
+
+.green {
+  background: #00a84a;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* BOTÕES */
+
+.buttons {
+  margin: 20px 0;
+  display: flex;
+  gap: 12px;
+}
+
+.play-btn {
+  background: #3fbf3f;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.list-btn {
+  background: #333;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+/* DESCRIÇÃO */
+
+.description {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* 🔥 NOVO CARROSSEL INFINITO SEM CORTES */
+
+.carousel-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  margin-top: 20px;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 12px;
+  width: max-content;
+  animation: slideTrack 40s linear infinite;
+}
+
+.carousel-track img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@keyframes slideTrack {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* BOTÃO DE SOM */
+
+.audio-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 14px;
+  font-size: 20px;
+  border-radius: 50%;
+  background: black;
+  color: white;
+  border: none;
+  z-index: 999;
+  cursor: pointer;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 768px) {
+
+  .nav-links {
+    display: none;
+  }
+
+  .banner-text h1 {
+    font-size: 24px;
+  }
+
+  .banner-video {
+    height: 60vh;
+  }
+
+}
